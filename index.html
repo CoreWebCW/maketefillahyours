@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Upgrade! Make Tefillah Yours</title>
-<meta name="description" content="Upgrade! Welcomes Winter Shabbosim: a 4-part live global teleconference, Monday–Thursday, November 16–19 (ו-ט כסלו). Four 12-minute sessions, recorded for future listening. Registration closes Friday, November 13.">
-<meta property="og:title" content="Upgrade! Make Tefillah Yours">
-<meta property="og:description" content="Shabbos: Upgrade your Connection. A 4-part live global teleconference, November 16–19. Registration closes Friday, November 13.">
-<meta property="og:image" content="https://maketefillahyours.com/upgrade-shabbos.jpg">
+<title>Upgrade! Make Tefillah Yours | Al HaNissim Chanukah Special</title>
+<meta name="description" content="Upgrade! Make Tefillah Yours invites you to join Al HaNissim: Celebrating the Fight! A complimentary 12-minute Chanukah message. Call 605-313-9879, access code 183611#. Chanukah special: Upgrade your Shemoneh Esrei in one month for $36 (regular $68).">
+<meta property="og:title" content="Upgrade! Make Tefillah Yours | Al HaNissim">
+<meta property="og:description" content="Al HaNissim: Celebrating the Fight! A complimentary 12-minute Chanukah message, plus a Chanukah special on Upgrade: $36 (regular $68).">
+<meta property="og:image" content="https://maketefillahyours.com/upgrade-chanukah.jpg">
 <meta property="og:url" content="https://maketefillahyours.com/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -38,17 +38,36 @@
   .contact { margin: 18px 0 0; font: 16px/1.5 Georgia, "Times New Roman", serif; color: #4a3466; text-align: center; }
   .contact a { color: #6b4a93; font-weight: 600; text-decoration: none; border-bottom: 1px solid #c9b8dc; }
   .contact a:hover { border-color: #6b4a93; }
+  /* Invisible tap areas over phone numbers, register line and email on the flyer */
+  .hit { position: absolute; display: block; border-radius: 6px; }
+  .hit:focus-visible { outline: 3px solid #6b4a93; outline-offset: 2px; }
+  .hit-us    { left: 19%;   top: 66.1%; width: 62.8%; height: 2.4%; }
+  .hit-intl  { left: 74.5%; width: 22.5%; height: 1.44%; }
+  .hit-il { top: 71.0%; } .hit-au { top: 72.45%; } .hit-be { top: 73.9%; }
+  .hit-en { top: 75.35%; } .hit-mx { top: 76.8%; } .hit-za { top: 78.25%; }
+  .hit-reg   { left: 5.8%;  top: 85.9%; width: 40%;   height: 2.0%; }
+  .hit-email { left: 5.8%;  top: 95.9%; width: 30.5%; height: 2.0%; }
+  html { scroll-behavior: smooth; }
 </style>
 </head>
 <body>
   <main class="flyer">
     <picture>
-      <source srcset="upgrade-shabbos.webp" type="image/webp">
-      <img src="upgrade-shabbos.jpg" width="1640" height="2320"
-           alt="Upgrade! Welcomes Winter Shabbosim. Shabbos: Upgrade your Connection. A 4 part live global teleconference, Monday–Thursday, November 16–19, ו-ט כסלו. Four 12 minute sessions, recorded for future listening. Monday: Shabbos: The Greatest Treasure. Tuesday: Hachana L'Shabbos. Wednesday: The Three Unique Z'manim of Shabbos. Thursday: Escorting the Queen; Melava Malka. We keep Shabbos; let's Upgrade it! Registration closes Friday, November 13. לעילוי נשמת אברהם מאיר בן ישראל ומרת בריינדל בת יהושע">
+      <source srcset="upgrade-chanukah.webp" type="image/webp">
+      <img src="upgrade-chanukah.jpg" width="1640" height="2320"
+           alt="Upgrade! Make Tefillah Yours. Discover the heartbeat of Tefillah, one day at a time. Invites you to join: על הניסים, Celebrating the Fight! A complimentary 12 minute Chanukah message based on Al HaNissim. Call: United States 605-313-9879, access code 183611#. Tefillah means connection. To Hashem. To Ourselves. To our Tafkid. Make it yours! Upgrade your Shemoneh Esrei in one month! 16 playback recordings of Daily Whispers: each unit, 12 minutes to transform your daily Tefillah! Call: Eretz Yisroel 076 599 7927, Australia 075 660 6014, Belgium 0480 20 11 18, England 0333 015 4199, Mexico 55 8880 8077, South Africa 0101095278. Access code is 183611#. Regular price $68, Chanukah sale $36. Click here to register and pay, or go to www.maketefillahyours.com. Zelle payment option. Chanukah special! Contact Mrs. Rivkie Karp, maketefillahyours@gmail.com.">
     </picture>
+    <a class="hit hit-us" href="tel:+16053139879,,183611#" aria-label="Call United States 605-313-9879, access code 183611#"></a>
+    <a class="hit hit-intl hit-il" href="tel:+972765997927,,183611#" aria-label="Call Eretz Yisroel 076 599 7927, access code 183611#"></a>
+    <a class="hit hit-intl hit-au" href="tel:+61756606014,,183611#" aria-label="Call Australia 075 660 6014, access code 183611#"></a>
+    <a class="hit hit-intl hit-be" href="tel:+32480201118,,183611#" aria-label="Call Belgium 0480 20 11 18, access code 183611#"></a>
+    <a class="hit hit-intl hit-en" href="tel:+443330154199,,183611#" aria-label="Call England 0333 015 4199, access code 183611#"></a>
+    <a class="hit hit-intl hit-mx" href="tel:+525588808077,,183611#" aria-label="Call Mexico 55 8880 8077, access code 183611#"></a>
+    <a class="hit hit-intl hit-za" href="tel:+27101095278,,183611#" aria-label="Call South Africa 0101095278, access code 183611#"></a>
+    <a class="hit hit-reg" href="#register" aria-label="Register and pay"></a>
+    <a class="hit hit-email" href="mailto:maketefillahyours@gmail.com" aria-label="Email maketefillahyours@gmail.com"></a>
   </main>
-  <div style="text-align:center;padding:24px 16px 40px;">
+  <div id="register" style="text-align:center;padding:24px 16px 40px;">
 <script async
   src="https://js.stripe.com/v3/buy-button.js">
 </script>
